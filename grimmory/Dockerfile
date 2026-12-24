@@ -1,4 +1,4 @@
-FROM docker.io/grimmory/grimmory:v3.5.1
+FROM docker.io/grimmory/grimmory:v3.7.0
 
 COPY <<'EOF' /usr/local/bin/entrypoint-env.sh
 #!/bin/sh
